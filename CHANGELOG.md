@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.7.7](https://github.com/meridianlabs-ai/inspect_scout/compare/0.7.6...0.7.7) (2026-12-31)
+
+
+### Bug Fixes
+
+* a scout.yaml model no longer discards the scan job's generate_config ([#1085](https://github.com/meridianlabs-ai/inspect_scout/issues/1085)) ([4182136](https://github.com/meridianlabs-ai/inspect_scout/commit/4182136b2618bf185b91480fe19dfc5f9a007a5b))
+* compare JSON fields with whole-number filters without rounding ([#1095](https://github.com/meridianlabs-ai/inspect_scout/issues/1095)) ([7ee1f7d](https://github.com/meridianlabs-ai/inspect_scout/commit/7ee1f7da6b1ce1a6222b80c13aeea72afd3860e4))
+* scout view filter code preserves BETWEEN and NOT BETWEEN bounds ([#1086](https://github.com/meridianlabs-ai/inspect_scout/issues/1086)) ([70fde95](https://github.com/meridianlabs-ai/inspect_scout/commit/70fde958181ce288dcfba3d22b7e18503639512f))
+
 ## [0.7.6](https://github.com/meridianlabs-ai/inspect_scout/compare/0.7.5...0.7.6) (2026-12-30)
 
 
